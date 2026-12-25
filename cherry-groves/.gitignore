@@ -1,0 +1,8 @@
+cubiomes/
+obj/
+cherry
+grove
+finds-*.txt
+state*.txt
+test/found-*.txt
+test/*.log

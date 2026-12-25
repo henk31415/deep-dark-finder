@@ -1,8 +1,23 @@
+# Giant deep darks and cherry groves
+
+Searches Minecraft seeds for giant connected biomes, on an NVIDIA graphics card. Most of the maths, code and testing was done by Claude, an AI made by Anthropic.
+
+There are three searches, each with its own page, pictures and finds:
+
+| Search | Biggest find so far | Seed |
+|---|---:|---|
+| **Deep dark, Large Biomes** (this page) | 1,566,993,200 blocks | `76471596834345` |
+| **[Deep dark beyond the world border](beyond-border)**, Large Biomes | 1,658,012,176 blocks | `197937585203152` |
+| **[Cherry groves](cherry-groves)**, Large Biomes | 9,317,808 blocks | `3141608412558749404` |
+| **[Cherry groves](cherry-groves)**, normal worlds | 2,682,768 blocks | `3141597519492388481` |
+
+They are separate programs, and each folder has its own `build.sh`. The rest of this page is about the first one.
+
 # Deep dark finder for Large Biomes
 
-Searches Minecraft seeds for giant connected deep darks in **Large Biomes** worlds, on an NVIDIA graphics card. Most of the maths, code and testing was done by Claude, an AI made by Anthropic.
+Searches **Large Biomes** worlds for giant connected deep darks inside the world border.
 
-## Biggest find so far
+## Biggest find inside the border
 
 **1,566,993,200 blocks** of connected deep dark
 
@@ -132,7 +147,7 @@ The code for these steps is in [`src`](src). Start reading at [`deepdark.cu`](sr
 
 ## Mostly written by AI
 
-The idea of scoring layers by their variance is Henk31415's, and the seed filter grew out of it. Claude did most of the maths, the code and the testing.
+The idea behind the score of the seed filter is Henk31415's. Claude did most of the maths, the code and the testing.
 
 ## Credits and licence
 
